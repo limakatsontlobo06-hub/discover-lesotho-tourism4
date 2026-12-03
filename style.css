@@ -1,0 +1,554 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+}
+
+
+
+header {
+    background-color: darkgreen;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    color: blue;
+    font-size: 28px;
+}
+
+header nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: lightblue;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+header nav a:hover {
+    background-color: blue;
+    color: white;
+}
+
+
+
+main {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: black;
+    margin-bottom: 20px;
+}
+
+
+.home-page {
+    background-image: url("./images/60.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100px;
+}
+
+
+
+.home-page main {
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.home-page main section:last-of-type {
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.home-page .home-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.home-page .footer {
+    margin-top: 0;
+}
+
+
+
+body.dark-mode,
+body.dark-mode main,
+body.dark-mode section {
+    background-color: black;
+    color: white;
+}
+
+body.dark-mode header {
+    background-color: black;
+}
+
+
+
+body.dark-mode header h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode label {
+    color: white;
+}
+
+body.dark-mode .card,
+body.dark-mode .card-body,
+body.dark-mode .image > div,
+body.dark-mode form,
+body.dark-mode .activity-box {
+    background-color: dimgrey;
+    color: white;
+}
+
+body.dark-mode .card-title,
+body.dark-mode .card-text {
+    color: white;
+}
+
+body.dark-mode .accordion-item,
+body.dark-mode .accordion-button {
+    background-color: dimgrey;
+    color: white;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: grey;
+    color: white;
+}
+
+body.dark-mode .footer {
+    background-color: black;
+}
+
+body.dark-mode .footer p {
+    color: white;
+}
+
+
+body.dark-mode nav,
+body.dark-mode .navbar {
+    background-color: black;
+}
+
+body.dark-mode .navbar .nav-link {
+    color: white ;
+}
+
+body.dark-mode .navbar .nav-link:hover {
+    color: lightgreen ;
+}
+
+body.dark-mode .navbar-toggler {
+    border-color: white;
+}
+
+body.dark-mode .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.about-page {
+    background-color: white;
+}
+
+.about-page .accommodation-item {
+    margin-bottom: 20px;
+}
+
+.about-page .accommodation-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.about-page .card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.about-page .card-body {
+    padding: 20px;
+}
+
+.about-page #placeSearch {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+.date-time {
+    text-align: center;
+    color: black;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+
+.product-page {
+    background-color: white;
+}
+
+.product-page #productSearch {
+    border: 2px solid skyblue;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.product-page #productMessage {
+    color: deepskyblue;
+    font-weight: bold;
+}
+
+.product-page .product-item {
+    display: flex;
+}
+
+.product-page .product-item .card {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.product-page .product-item .product-image {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background-color: white;
+}
+
+
+.activity-box {
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.pink {
+    background-color: white;
+}
+
+.blue {
+    background-color: white;
+}
+
+.activity-video {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+}
+
+.activity-box p {
+    margin-top: 10px;
+}
+
+
+.image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.image > div {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+
+
+.contact-page {
+    background-color: white;
+}
+
+.contact-page form,
+.contact-page .accommodation-form {
+    background-color: white;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 10px;
+    max-width: 650px;
+}
+
+.contact-page form h3,
+.contact-page h2 {
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-page label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: black;
+}
+
+.contact-page input:not([type="radio"]),
+.contact-page select,
+.contact-page textarea {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.contact-page input:focus,
+.contact-page textarea:focus {
+    border-color: skyblue;
+    outline: none;
+}
+
+.contact-page input[type="radio"] {
+    margin: 8px;
+}
+
+.contact-page button {
+    background-color: blue;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+
+.footer {
+    background-color: darkgreen;
+    color: white;
+    padding: 8px 12px;
+    margin-top: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-section h3 {
+    color:blue;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.footer-section p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.footer-section a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 3px;
+    font-size: 12px;
+}
+
+.footer-section a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid white;
+    margin-top: 8px;
+    padding-top: 4px;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    margin-bottom: 0;
+}
+
+
+@media screen and (max-width: 992px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header nav {
+        gap: 8px;
+    }
+
+    header nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .image {
+        width: 95%;
+        gap: 15px;
+    }
+
+    .activity-video {
+        height: 250px;
+    }
+
+    .product-page .product-item .product-image {
+        height: 250px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    header nav a {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        margin-bottom: 20px;
+    }
+
+   
+    .home-page {
+        background-attachment: scroll;
+        min-height: 100vh;
+    }
+
+    .home-page main {
+        padding-bottom: 0;
+    }
+
+    .home-page main section:last-of-type {
+        margin-bottom: 0;
+    }
+
+    
+    .image {
+        grid-template-columns: 1fr;
+        width: 95%;
+        gap: 15px;
+    }
+
+    .image img {
+        height: 230px;
+    }
+
+    
+
+    .activity-box {
+        padding: 15px;
+    }
+
+    .activity-video {
+        height: 220px;
+    }
+
+    
+
+    .product-page .product-item {
+        display: block;
+    }
+
+    .product-page .product-item .product-image {
+        height: 220px;
+    }
+
+   
+
+    .contact-page form,
+    .contact-page .accommodation-form {
+        width: 100%;
+        padding: 15px;
+    }
+
+   
+
+    .footer {
+        padding: 8px;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+
+    .home-page .footer {
+        margin-top: 0;
+    }
+}
